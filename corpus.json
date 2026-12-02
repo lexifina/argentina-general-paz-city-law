@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/general-paz/acts",
+ "path": "argentina/buenos-aires/general-paz/acts",
+ "acts": 156,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de General Paz (SIBOM)",
+ "name": "General Paz",
+ "code": "AR-B-GENERAL-PAZ",
+ "language": "es",
+ "coverage": "156 acts, 156 dated versions from 2023-12-08 to 2026-10-08; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2023-12-08",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de General Paz (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
